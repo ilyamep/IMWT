@@ -1,0 +1,275 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fotos in PDF umwandeln – Kostenlos</title>
+    <meta name="description" content="Kostenloser Online-Konverter von Fotos zu PDF. Keine Anmeldung erforderlich." />
+    <meta property="og:title" content="Fotos in PDF umwandeln – Kostenlos &amp; Sofort" />
+    <meta property="og:description" content="Kostenloser Online-Konverter von Fotos zu PDF. Keine Anmeldung erforderlich." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://ultratools.net/" />
+    <meta property="og:site_name" content="Fotos-zu-PDF-Konverter" />
+    <meta property="og:image" content="http://ultratools.net/image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Fotos in PDF umwandeln – Kostenlos &amp; Sofort" />
+    <meta name="twitter:description" content="Kostenloser Online-Konverter von Fotos zu PDF. Keine Anmeldung erforderlich." />
+    <meta name="twitter:image" content="http://ultratools.net/image.png" />
+    <link rel="canonical" href="http://ultratools.net/" />
+    <link rel="stylesheet" href="/style.css" />
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.9.179/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <script>
+
+        const url = 'example.pdf';
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1826375576537836"
+            crossorigin="anonymous"></script>
+
+    <script defer="" data-domain="ultratools.net" src="https://dnlog.com/js/script.tagged-events.js"></script>
+</head>
+
+
+
+
+<main class="container mx-auto px-4 py-8 max-w-4xl relative">
+    <script src="/code.js" defer></script>
+
+    <section class="mb-12">
+
+        <div class="absolute top-4 right-4">
+            <select id="languageSwitcher"
+                    class="border border-gray-300
+       px-7 py-2.8
+       text-base
+       bg-white shadow-md">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="de">Deutsch</option>
+            </select>
+        </div>
+
+        <h2 class="text-4xl md:text-4xl font-bold text-center text-gray-900 mb-6">Fotos-zu-PDF-Konverter</h2>
+        <div class="bg-white rounded-lg shadow-sm p-6">
+            <h2 class="text-lg md:text-xl text-gray-600 mb-8">
+                Kombiniere ganz einfach mehrere Fotos in einer einzigen PDF-Datei, um sie zu katalogisieren und mit anderen zu teilen.
+                Keine Begrenzung der Dateigröße, keine Registrierung, kein Wasserzeichen.
+                Dieser Service dreht, optimiert und verkleinert Bilder automatisch, behält jedoch die ursprüngliche Auflösung bei.
+            </h2>
+            <ol class="space-y-4">
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center font-semibold mr-4">1</span>
+                    <div>
+                        <p class="text-gray-600 text-sm">
+                            Klicke auf das Upload-Symbol und wähle die Bilder aus, die du konvertieren möchtest.
+                            Du kannst Dateien auch in den Ablagebereich ziehen, um den Upload zu starten.
+                            Warte, bis die Upload- und Konvertierungsprozesse abgeschlossen sind.
+                        </p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center font-semibold mr-4">2</span>
+                    <div>
+                        <p class="text-gray-600 text-sm">
+                            Deine Dateien stehen sofort zum Download bereit — klicke einfach auf die Schaltfläche „Speichern“ in deinem Browser.
+                        </p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+
+
+    <div class="flex gap-2" id="tabs">
+        <div class="tab py-3 px-6 text-center font-semibold rounded-t-lg cursor-pointer bg-white text-gray-500 border border-gray-300">
+            Fotos zu PDF
+        </div>
+        <div class="tab py-3 px-6 text-center font-semibold rounded-t-lg cursor-pointer bg-white text-gray-500 border border-gray-300">
+            PDF zu Foto
+        </div>
+    </div>
+
+
+
+
+    <section class="bg-white rounded-lg rounded-tl-none shadow-md p-6 md:p-8 mb-12" id="uploadSection">
+        <form method="POST" action="/job" enctype="multipart/form-data" class="space-y-6" id="uploadForm">
+            <div id="uploadArea" class="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center hover:border-gray-400 transition-colors">
+                <label for="file" class="block cursor-pointer">
+                    <svg id="uploadIcon" class="mx-auto h-12 w-12 text-gray-400 mb-4" stroke="currentColor" fill="none" viewBox="0 0 48 48" aria-hidden="true">
+                        <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4 4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <div id="uploadText">
+                        <span class="block text-sm font-medium text-gray-700 mb-2">Click to upload or drag and drop</span>
+                        <span class="block text-xs text-gray-500 mb-1">PNG or JPEG files only</span>
+                        <span class="block text-xs text-gray-400">Max file size: 10 MB</span>
+                    </div>
+                    <div id="fileInfo" class="hidden">
+                        <svg class="mx-auto h-12 w-12 text-green-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg><p class="text-sm font-semibold text-gray-900 mb-1" id="fileName"></p>
+                        <p class="text-xs text-gray-500" id="fileSize"></p>
+                        <button type="button" id="removeFile" class="mt-3 text-sm text-teal-600 hover:text-teal-700 underline">Choose different file</button>
+                    </div>
+                    <input type="file"
+                           id="file"
+                           name="files"
+                           accept="image/png,image/jpeg"
+                           multiple
+                           class="hidden" />
+
+                </label>
+            </div>
+            <div id="errorMessage" class="hidden p-4 bg-red-50 border border-red-200 rounded-lg text-center">
+                <p class="text-red-600 font-medium" id="errorText">Please select a photo file first</p>
+            </div>
+            <div class="flex justify-center">
+                <button type="submit" class="w-full md:w-auto md:min-w-64 bg-teal-600 hover:bg-teal-700 text-white font-semibold py-4 px-12 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg plausible-event-name=Convert">Convert</button>
+            </div>
+        </form>
+
+        <div id="processingState" class="hidden text-center py-12">
+            <div class="inline-block animate-spin rounded-full h-16 w-16 border-b-4 border-teal-600 mb-6"></div>
+            <h2 class="text-2xl font-bold text-gray-900 mb-3">Processing Your Image</h2>
+            <p class="text-gray-600">Please wait while we convert your files...</p>
+            <p class="text-sm text-gray-500 mt-2">Just sec...</p>
+        </div>
+    </section>
+
+    <!--<section class="mb-12">
+        <div class="bg-teal-50 border border-teal-200 rounded-lg p-6 text-center">
+            <p class="text-gray-700">Convert files up to 10mb</p>
+        </div>
+    </section>-->
+
+    <header class="text-center mb-12">
+        <!--<h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Photo to PDF Converter</h1>
+        <p class="text-lg md:text-xl text-gray-600 mb-8">Free and instant Photo to PDF conversion.</p>-->
+        <section class="mb-12">
+
+            <div class="bg-teal-50 border border-teal-50 rounded-lg p-6 text-center">
+                <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1826375576537836"
+                        crossorigin="anonymous"></script>
+                <!-- IMWT_H -->
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-1826375576537836"
+                     data-ad-slot="1154417454"
+                     data-ad-format="auto"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                    (adsbygoogle = window.adsbygoogle || []).push({ });
+                </script>
+            </div>
+        </section>
+    </header>
+
+
+    <section class="mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Warum Fotos in PDF umwandeln?</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Über das PNG/JPEG-Format</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    PNG (Portable Network Graphics) unterstützt verlustfreie Kompression und Transparenz, was es ideal für Logos, Grafiken und Text macht. Es liefert hervorragende Qualität, führt jedoch meist zu größeren Dateigrößen.<br><br>
+                    JPEG (Joint Photographic Experts Group) verwendet verlustbehaftete Kompression, um die Dateigröße klein zu halten, was es perfekt für Fotos und realistische Bilder macht. Es unterstützt keine Transparenz und wiederholtes Speichern kann die Qualität verringern.
+                </p>
+            </div>
+            <div class="bg-white rounded-lg shadow-sm p-6">
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Über das PDF-Format</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    PDF (Portable Document Format) ist ein universelles Dateiformat, das die Dokumentformatierung auf allen Geräten und Plattformen beibehält. Die Umwandlung von PNG/JPEG in PDF gewährleistet maximale Kompatibilität und erleichtert das Anzeigen, Teilen und Drucken deiner Bilder auf jedem Gerät ohne spezielle Software.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Vorteile unseres Konverters</h2>
+        <div class="bg-white rounded-lg shadow-sm p-6">
+            <ul class="space-y-3">
+                <li class="flex items-start">
+                    <svg class="h-6 w-6 text-green-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span class="text-gray-700">
+                        <strong>Schnelle Konvertierung:</strong> Wandle deine Fotos in Sekunden ins PDF-Format um.
+                    </span>
+                </li>
+                <li class="flex items-start">
+                    <svg class="h-6 w-6 text-green-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span class="text-gray-700">
+                        <strong>Keine Registrierung:</strong> Konvertiere Bilder ohne Kontoerstellung oder Anmeldung.
+                    </span>
+                </li>
+                <li class="flex items-start">
+                    <svg class="h-6 w-6 text-green-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span class="text-gray-700">
+                        <strong>Kostenlos:</strong> Vollständig kostenloser Online-Konverter.
+                    </span>
+                </li>
+                <li class="flex items-start">
+                    <svg class="h-6 w-6 text-green-600 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span class="text-gray-700">
+                        <strong>Sicher:</strong> Deine Dateien werden nicht auf unseren Servern gespeichert.
+                    </span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+
+    <section class="mb-12">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Wie Fotos in PDF umwandeln?</h2>
+        <div class="bg-white rounded-lg shadow-sm p-6">
+            <ol class="space-y-4">
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center font-semibold mr-4">1</span>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-1">Lade deine Fotodatei hoch</h3>
+                        <p class="text-gray-600 text-sm">Klicke auf den Upload-Bereich oben oder ziehe deine Fotodatei hinein.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center font-semibold mr-4">2</span>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-1">Klicke auf Jetzt konvertieren</h3>
+                        <p class="text-gray-600 text-sm">Drücke die Schaltfläche &quot;Jetzt konvertieren&quot;, um den Konvertierungsprozess zu starten.</p>
+                    </div>
+                </li>
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center font-semibold mr-4">3</span>
+                    <div>
+                        <h3 class="font-semibold text-gray-900 mb-1">Lade deine PDF-Datei herunter</h3>
+                        <p class="text-gray-600 text-sm">Dein konvertiertes PDF-Dokument wird automatisch heruntergeladen.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+
+
+
+    <footer class="pt-8 border-t border-gray-200">
+        <div class="text-center text-sm text-gray-500">
+            <p>© 2026 ultratools.net. All rights reserved.</p>
+        </div>
+    </footer>
+</main>
+
+</body>
+</html>
